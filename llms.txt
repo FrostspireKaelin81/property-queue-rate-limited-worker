@@ -1,0 +1,19 @@
+# property-queue-rate-limited-worker
+
+> A typed Python worker that rate-limits property-management jobs from an Infrai queue.
+
+## What this repository proves
+
+User outcome: A compact typed queue worker that makes rate limiting and acknowledgement observable.
+Use case: property-job-worker
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.queue.consume`
+
+Infrai capabilities used: queue.consume, queue.ack
+Runnable entry points: see README.md
+Verification sources: `tests/test_queue_worker.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
